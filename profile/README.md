@@ -37,6 +37,7 @@ another region, another lending box - is a new criterion row, with no release.
 |---|---|
 | [`lend8-admin`](https://github.com/Lend8-dev/lend8-admin) | The operator console app: a staff-only SDUI rendering host over the admin pages each service publishes |
 | [`lend8-app`](https://github.com/Lend8-dev/lend8-app) | The product app: deals, criteria, offers and the personal workspace through the BFF proxy |
+| [`lend8-e2e`](https://github.com/Lend8-dev/lend8-e2e) | Playwright browser journeys for the operator console and the product app over the BFF proxy |
 
 ## Platform Dependencies
 
